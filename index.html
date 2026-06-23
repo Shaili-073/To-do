@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h3>Task Title</h3>
+    <input type="text" id="title" placeholder="Task Title">
+
+    <textarea id="description" placeholder="Task Description"></textarea>
+
+    <div class="row">
+      <div class="time">
+        <label style="font-style: bold; font-weight: 600;">Duration Time</label>
+        </br>
+        <input type="text" id="duration" placeholder="1h 30m" style="width: 200px;">
+      </div>
+      <div class="date">
+        <label style="font-style: bold; font-weight: 600;">Due Date</label></br>
+         <!-- </br> -->
+        <input type="date" id="date" placeholder="Select Date" style="width: 200px;">
+      </div>
+    </div>
+
+    <div class="checkbox">
+      <input type="checkbox" id="completed">
+      <label for="completed" style="white-space: nowrap; padding-bottom:7px;">Is Completed</label>
+    </div>
+
+    <div class="buttons">
+      <button class="btn-add" onclick="addTask()">Add Task</button>
+      <button class="btn-edit" onclick="editTask()">Edit</button>
+      <button class="btn-delete" onclick="deleteTask()">Delete</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Task List</h3>
+    <div id="taskList"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
